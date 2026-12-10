@@ -1,7 +1,7 @@
 function Footer() {
   return (
     <footer>
-      <p>© 2026 - Pedro Lucas de Albuquerque Silva</p>
+      <p>© 2026 - Erisvan Alves</p>
     </footer>
   )
 }
